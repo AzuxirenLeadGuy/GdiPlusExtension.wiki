@@ -6,5 +6,5 @@ Welcome to the GdiPlusExtension wiki!
 
 As of now, you can do the following:
 
-- Filtering
-- Dithering
+- [[Filtering]]
+- [[Dithering]]
