@@ -7,17 +7,17 @@ These are the following methods in this static class
 public static class Dithering
 {
 
-	public static void ThresholdingDither(this Bitmap bitmap, byte threshold)
+	public static void ThresholdingDither(this Bitmap bitmap, byte threshold) {...}
 
-	public static void RandomDither(this Bitmap bitmap)
+	public static void RandomDither(this Bitmap bitmap) {...}
 	
-	public static void PatterningDither(this Bitmap bitmapimage, PatterningDitherAlgorithm algorithm, Color[] palette)
+	public static void PatterningDither(this Bitmap bitmapimage, PatterningDitherAlgorithm algorithm, Color[] palette) {...}
 		
-	public static void PatterningDither(this Bitmap bitmap, PatterningDitherAlgorithm algorithm, DefaultDitherPalettes type)
+	public static void PatterningDither(this Bitmap bitmap, PatterningDitherAlgorithm algorithm, DefaultDitherPalettes type) {...}
 
-	public static Color[] GetDefaultColorPalette(DefaultDitherPalettes p);
+	public static Color[] GetDefaultColorPalette(DefaultDitherPalettes p) {...}
 
-	public static void OrderedDithering(this Bitmap bitmap, byte bayerMatrixLength = 2, bool colorOutput = false)
+	public static void OrderedDithering(this Bitmap bitmap, byte bayerMatrixLength = 2, bool colorOutput = false) {...}
 }
 ```
 
