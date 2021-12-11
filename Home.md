@@ -8,3 +8,4 @@ As of now, you can do the following:
 
 - [[Filtering]]
 - [[Dithering]]
+- [[Color-Scaling]]
